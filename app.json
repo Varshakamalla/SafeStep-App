@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "SAFESTEP",
+    "slug": "safestep",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "config": {
+        "googleMapsApiKey": "AIzaSyBAzz4HMM-7pnlU0yQ_br1PWT3DsNE_B6w"
+      },
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "SafeStep uses microphone for voice commands",
+        "NSSpeechRecognitionUsageDescription": "SafeStep needs speech recognition for navigation",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.anonymous.safestep"
+    },
+    "android": {
+      "package": "com.anonymous.safestep",
+      "permissions": [
+        "RECORD_AUDIO",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBAzz4HMM-7pnlU0yQ_br1PWT3DsNE_B6w"
+        }
+      }
+    },
+    "extra": {
+      "GOOGLE_MAP_KEY": "AIzaSyBAzz4HMM-7pnlU0yQ_br1PWT3DsNE_B6w",
+      "eas": {
+        "projectId": "9f12a243-363a-48c5-b8d7-2e6b4e515e41"
+      }
+    },
+    "plugins": [
+      "expo-location",
+      "expo-camera",
+    ],
+    "owner": "varsha062005"
+  }
+}
